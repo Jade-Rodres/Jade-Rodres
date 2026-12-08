@@ -110,7 +110,9 @@
   PROJECTS
 </h2>
 
-<div align="center">
+<table align="center">
+<tr>
+<td align="center" valign="top" width="50%">
 
   <h3>SouJunior</h3>
 
@@ -137,10 +139,47 @@
     <a href="https://github.com/soujunior-squad-jasperc/landing-page"><img src="https://img.shields.io/badge/VIEW_PROJECT-0B3025?style=for-the-badge&logo=github&logoColor=white" alt="View Project"></a>&nbsp;&nbsp;<a href="https://jasperc-soujunior.jasperc.workers.dev"><img src="https://img.shields.io/badge/LIVE_DEMO-0B3025?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo"></a>
   </p>
 
-</div>
+</td>
+<td align="center" valign="top" width="50%">
+
+  <h3>Rota Verde</h3>
+
+  <strong>Plataforma web de reciclagem — Projeto de Extensão</strong>
+
+  <p>
+    Plataforma que conecta moradores a coletores de recicláveis
+    no bairro Laranjal (Viçosa - MG), com orientações de descarte
+    correto e busca de pontos de coleta. Interface pensada para
+    pessoas com pouco letramento digital.
+  </p>
+
+  <p>
+    Projeto de extensão da Univiçosa.
+  
+  </p>
+
+  <p>
+    <em>⚠️ Os dados de pontos de coleta e contatos ainda não foram inseridos. A versão atual usa apenas exemplos.</em>
+  </p>
+
+  <img src="https://img.shields.io/badge/HTML5-0B3025?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+
+  <img src="https://img.shields.io/badge/HTML5-0B3025?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-0B3025?style=for-the-badge&logo=css&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-0B3025?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Figma-0B3025?style=for-the-badge&logo=figma&logoColor=white" alt="Figma">
+
+  <br><br>
+
+  <p>
+    <a href="https://github.com/projeto-Rota-Verde/rota-verde"><img src="https://img.shields.io/badge/VIEW_PROJECT-0B3025?style=for-the-badge&logo=github&logoColor=white" alt="View Project"></a>&nbsp;&nbsp;<a href="https://projeto-rota-verde.github.io/rota-verde/"><img src="https://img.shields.io/badge/LIVE_DEMO-0B3025?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo"></a>
+  </p>
+
+</td>
+</tr>
+</table>
 
 <br>
-
 
 
 <!-- ==================== DEV ACTIVITY ==================== -->

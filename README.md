@@ -163,8 +163,6 @@
   </p>
 
   <img src="https://img.shields.io/badge/HTML5-0B3025?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-
-  <img src="https://img.shields.io/badge/HTML5-0B3025?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
   <img src="https://img.shields.io/badge/CSS3-0B3025?style=for-the-badge&logo=css&logoColor=white" alt="CSS3">
   <img src="https://img.shields.io/badge/JavaScript-0B3025?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript">
   <img src="https://img.shields.io/badge/Figma-0B3025?style=for-the-badge&logo=figma&logoColor=white" alt="Figma">
